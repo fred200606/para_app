@@ -1,0 +1,20 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Base.Theme.ParaApp" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Customize your light theme here. -->
+        <item name="android:navigationBarColor">@color/white</item>
+        
+        <!-- Override Material 3 colors -->
+        <item name="colorPrimary">@color/m3_nav_active_blue</item>
+        <item name="colorSecondary">@color/m3_nav_active_indicator</item>
+
+        <!-- Modern BottomNav Styling -->
+        <item name="itemActiveIndicatorStyle">@style/App.BottomNav.Indicator</item>
+    </style>
+
+    <style name="App.BottomNav.Indicator" parent="Widget.Material3.BottomNavigationView.ActiveIndicator">
+        <item name="android:color">@color/m3_nav_active_indicator</item>
+    </style>
+
+    <style name="Theme.ParaApp" parent="Base.Theme.ParaApp" />
+</resources>
